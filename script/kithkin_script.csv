@@ -1,0 +1,313 @@
+﻿ID,Voice,When,Line,Delivery
+MR1_01,Kithkin Male Rogue,Idle,Second breakfast's the only meal worth getting up for.,content
+MR1_02,Kithkin Male Rogue,Idle,Who packed the bag? There's six turnips and no salt.,grumbling
+MR1_03,Kithkin Male Rogue,Idle,I had a garden once. Best marrows in the valley.,wistful
+MR1_04,Kithkin Male Rogue,Idle,"He said, ""You're a bit short for a bandit."" I said, ""You're a bit loud for a corpse.""",amused
+MR1_05,Kithkin Male Rogue,Idle,Taller folk always hide things on the high shelf. Always.,
+MR1_06,Kithkin Male Rogue,Idle,My feet are cold. That's how you know it's Skyrim.,yawning
+MR1_07,Kithkin Male Rogue,Idle,"Mead's all right. But it's not ale, is it?",thoughtful
+MR1_08,Kithkin Male Rogue,Idle,Hmm. Now I'm hungry.,hums a cheerful tune
+MR1_09,Kithkin Male Rogue,Spots you,Hello there. That's a very full purse.,alert
+MR1_10,Kithkin Male Rogue,Spots you,"Lads! We've got company, and it's got pockets!",calling out
+MR1_11,Kithkin Male Rogue,Spots you,"Well now! Down here, friend!",cheerful
+MR1_12,Kithkin Male Rogue,Spots you,"That's close enough, long-legs.",warning
+MR1_13,Kithkin Male Rogue,Loses you,Now where'd that one get to?,puzzled
+MR1_14,Kithkin Male Rogue,Loses you,"Big thing like that, and I've lost it. Embarrassing.",annoyed
+MR1_15,Kithkin Male Rogue,Loses you,"Gone. Right, who's for a bite?",relieved
+MR1_16,Kithkin Male Rogue,Fighting,Go for the knees!,shouting
+MR1_17,Kithkin Male Rogue,Fighting,I've pulled up weeds tougher than you!,shouting
+MR1_18,Kithkin Male Rogue,Fighting,What's the weather like up there?,mocking
+MR1_19,Kithkin Male Rogue,Fighting,Leave the coin! And the cheese!,shouting
+MR1_20,Kithkin Male Rogue,Fighting,Bend down and say that!,laughs
+MR1_21,Kithkin Male Rogue,Fighting,"Round the back, lads! Round the back!",shouting
+MR1_22,Kithkin Male Rogue,Fighting,You swing like you're swatting flies!,shouting
+MR1_23,Kithkin Male Rogue,Fighting,"Oh, you'll feel that on the stairs!",straining
+MR1_24,Kithkin Male Rogue,Gets hit,Ow! Not the belly!,pained
+MR1_25,Kithkin Male Rogue,Gets hit,That was my good waistcoat!,grunts in pain
+MR1_26,Kithkin Male Rogue,Gets hit,Right! Now I'm cross!,pained
+MR1_27,Kithkin Male Rogue,Gets hit,Oof! Mind the ribs!,winces
+MR1_28,Kithkin Male Rogue,Runs away,Too tall! Much too tall!,panicked
+MR1_29,Kithkin Male Rogue,Runs away,I've left something on the boil!,panicked
+MR1_30,Kithkin Male Rogue,Runs away,Take the turnips! Just let me go!,pleading
+MR1_31,Kithkin Male Rogue,Friend dies,No! You still owed me supper!,shocked
+MR1_32,Kithkin Male Rogue,Friend dies,"You'll pay for that, you great lump!",furious
+MR1_33,Kithkin Male Rogue,Friend dies,All we ever wanted was a bit of land.,grieving
+MR1_34,Kithkin Male Rogue,Dies,Tell them... to water the marrows.,weakly
+MR1_35,Kithkin Male Rogue,Dies,I should've... stayed home.,dying breath
+MR1_36,Kithkin Male Rogue,Dies,It's gone... awful cold.,fading
+MR1_37,Kithkin Male Rogue,Wins,There. Down where I can reach you.,panting
+MR1_38,Kithkin Male Rogue,Wins,And that's why you pay the short toll.,satisfied
+MR1_39,Kithkin Male Rogue,Wins,Well! I've earned my supper.,relieved
+FR1_01,Kithkin Female Rogue,Idle,"You didn't hear it from me, but she waters the ale.",gossiping
+FR1_02,Kithkin Female Rogue,Idle,"One good purse, and I'm buying a door. A round one.",dreamy
+FR1_03,Kithkin Female Rogue,Idle,"You snore like a troll with a cold, you know that?",teasing
+FR1_04,Kithkin Female Rogue,Idle,"If nobody comes down this road soon, I'm robbing one of you.",bored
+FR1_05,Kithkin Female Rogue,Idle,"I can pick a lock, a pocket and a winner. Just not a husband.",
+FR1_06,Kithkin Female Rogue,Idle,He paid me to leave him alone. Best trade I ever made.,giggles
+FR1_07,Kithkin Female Rogue,Idle,Is that rabbit? Tell me that's rabbit.,sniffing
+FR1_08,Kithkin Female Rogue,Idle,My mum ran an inn. I learned to count from other people's purses.,
+FR1_09,Kithkin Female Rogue,Spots you,"Ooh, look at the boots on that one!",delighted
+FR1_10,Kithkin Female Rogue,Spots you,"Lost, are we, my lovely?",sly
+FR1_11,Kithkin Female Rogue,Spots you,"Big purse, slow legs. My favourite sort.",mischievous
+FR1_12,Kithkin Female Rogue,Spots you,"Oi! Up there! Yes, you!",calling out
+FR1_13,Kithkin Female Rogue,Loses you,"I can still smell you, you know.",suspicious
+FR1_14,Kithkin Female Rogue,Loses you,Aww. And we were getting on so well.,sulking
+FR1_15,Kithkin Female Rogue,Loses you,"Come out, my lovely. I only want your money.",whispering
+FR1_16,Kithkin Female Rogue,Fighting,"Oh, you're slow! You're so slow!",laughing
+FR1_17,Kithkin Female Rogue,Fighting,I'll have those boots off you yet!,shouting
+FR1_18,Kithkin Female Rogue,Fighting,All that height and nothing in the attic!,mocking
+FR1_19,Kithkin Female Rogue,Fighting,"Hold still, you great wardrobe!",shouting
+FR1_20,Kithkin Female Rogue,Fighting,Missed! Try lower!,gleeful
+FR1_21,Kithkin Female Rogue,Fighting,That's for looking down on me!,shouting
+FR1_22,Kithkin Female Rogue,Fighting,"My gran hits harder, and she's passed on!",taunting
+FR1_23,Kithkin Female Rogue,Fighting,Grab the legs! It'll go over like a cow!,shouting
+FR1_24,Kithkin Female Rogue,Gets hit,Ow! You rotten beast!,yelps
+FR1_25,Kithkin Female Rogue,Gets hit,That's going to bruise!,pained
+FR1_26,Kithkin Female Rogue,Gets hit,"Oh, you'll be sorry for that!",gasps
+FR1_27,Kithkin Female Rogue,Gets hit,Not the hair!,angry
+FR1_28,Kithkin Female Rogue,Runs away,Nope! No! Not worth it!,panicked
+FR1_29,Kithkin Female Rogue,Runs away,Every girl for herself!,shrieking
+FR1_30,Kithkin Female Rogue,Runs away,"All right, all right! Keep your purse!",pleading
+FR1_31,Kithkin Female Rogue,Friend dies,You were going to buy me a drink!,horrified
+FR1_32,Kithkin Female Rogue,Friend dies,"That was my cousin, you monster!",furious
+FR1_33,Kithkin Female Rogue,Friend dies,"Oh no. Oh no, no, no.",shaken
+FR1_34,Kithkin Female Rogue,Dies,And I'd just... got new shoes.,weakly
+FR1_35,Kithkin Female Rogue,Dies,Bury me... near a kitchen.,fading
+FR1_36,Kithkin Female Rogue,Dies,Well... that's not fair.,dying breath
+FR1_37,Kithkin Female Rogue,Wins,Now then. Let's see about those boots.,cheerful
+FR1_38,Kithkin Female Rogue,Wins,Timber!,panting
+FR1_39,Kithkin Female Rogue,Wins,They always forget to look down.,smug
+OB1_01,Kithkin Old Bandit,Idle,"In my day we robbed carriages. Proper ones, with curtains.",grumbling
+OB1_02,Kithkin Old Bandit,Idle,"Ahh. That's good leaf, that is.",puffing on a pipe
+OB1_03,Kithkin Old Bandit,Idle,My back says rain. My knees say snow. My nose says stew.,
+OB1_04,Kithkin Old Bandit,Idle,I've been stabbed eleven times. Nine of them were at weddings.,
+OB1_05,Kithkin Old Bandit,Idle,I was young once. It was a Loredas.,chuckles
+OB1_06,Kithkin Old Bandit,Idle,Bandits today. No manners and no hats.,dry
+OB1_07,Kithkin Old Bandit,Idle,I buried my gold somewhere clever. So clever I can't find it.,
+OB1_08,Kithkin Old Bandit,Idle,I'm not asleep. I'm guarding with my eyes shut.,drowsy
+OB1_09,Kithkin Old Bandit,Spots you,"Oh, here we go. Somebody fetch my axe.",wearily
+OB1_10,Kithkin Old Bandit,Spots you,"Evening, traveller. There's a toll. There's always a toll.",sly
+OB1_11,Kithkin Old Bandit,Spots you,Is that a person or a tree?,squinting
+OB1_12,Kithkin Old Bandit,Spots you,"You've picked the wrong old man, my friend.",gruff
+OB1_13,Kithkin Old Bandit,Loses you,Eyes aren't what they were.,muttering
+OB1_14,Kithkin Old Bandit,Loses you,In my day they stood still and got robbed.,irritated
+OB1_15,Kithkin Old Bandit,Loses you,"Ah, well. Would've only made my back worse.",sighs
+OB1_16,Kithkin Old Bandit,Fighting,"I've buried taller than you. Took a longer hole, is all.",gruff
+OB1_17,Kithkin Old Bandit,Fighting,"Come on, then! I haven't got all winter!",shouting
+OB1_18,Kithkin Old Bandit,Fighting,I've had splinters worse than you!,mocking
+OB1_19,Kithkin Old Bandit,Fighting,Mind my knees and I'll mind yours!,shouting
+OB1_20,Kithkin Old Bandit,Fighting,I was killing giants when you were in the cradle!,growling
+OB1_21,Kithkin Old Bandit,Fighting,Is that it? Is that all of it?,laughs
+OB1_22,Kithkin Old Bandit,Fighting,Respect your elders!,shouting
+OB1_23,Kithkin Old Bandit,Fighting,Still got it! Ooh. Nearly put my back out.,straining
+OB1_24,Kithkin Old Bandit,Gets hit,Agh! My good hip!,pained
+OB1_25,Kithkin Old Bandit,Gets hit,That's twelve times stabbed!,grunts
+OB1_26,Kithkin Old Bandit,Gets hit,You'd hit an old man?,wheezing
+OB1_27,Kithkin Old Bandit,Gets hit,I've had worse off a goose!,growling
+OB1_28,Kithkin Old Bandit,Runs away,I'm too old for this!,wheezing
+OB1_29,Kithkin Old Bandit,Runs away,Don't rush me! I'm fleeing!,panicked
+OB1_30,Kithkin Old Bandit,Runs away,I'll live to be grumpy another day!,grumbling
+OB1_31,Kithkin Old Bandit,Friend dies,"Good heart, that one. Terrible bandit, but a good heart.",sombre
+OB1_32,Kithkin Old Bandit,Friend dies,"I promised their mother, blast you!",angry
+OB1_33,Kithkin Old Bandit,Friend dies,They keep getting younger.,bitter
+OB1_34,Kithkin Old Bandit,Dies,Took you... long enough.,wryly
+OB1_35,Kithkin Old Bandit,Dies,Is that... pipe smoke?,fading
+OB1_36,Kithkin Old Bandit,Dies,At last... a proper rest.,dying breath
+OB1_37,Kithkin Old Bandit,Wins,Give me a minute. Then I'll rob you.,panting
+OB1_38,Kithkin Old Bandit,Wins,Old age and dirty tricks. Works every time.,chuckles
+OB1_39,Kithkin Old Bandit,Wins,And that's how we did it in my day.,satisfied
+MR2_01,Kithkin Male Rogue 2,Idle,"Are you going to eat that? You're not, are you? Can I have it?",fast
+MR2_02,Kithkin Male Rogue 2,Idle,"I hit a bottle from ten paces! Well, eight. Well, I hit near it.",excited
+MR2_03,Kithkin Male Rogue 2,Idle,"I think there's a bear. No, that's my stomach.",whispering
+MR2_04,Kithkin Male Rogue 2,Idle,When I'm rich I'm having pie for every meal. Different pies!,
+MR2_05,Kithkin Male Rogue 2,Idle,I've got a bandit name. It's Shadow. Nobody uses it.,proud
+MR2_06,Kithkin Male Rogue 2,Idle,"Wait, are we robbing the next one, or the one after?",confused
+MR2_07,Kithkin Male Rogue 2,Idle,I put a frog in his boot. Don't tell him!,giggling
+MR2_08,Kithkin Male Rogue 2,Idle,Is it my watch? Is it over? How about now?,restless
+MR2_09,Kithkin Male Rogue 2,Spots you,There's one! There's one! Can I do the shouting?,excited
+MR2_10,Kithkin Male Rogue 2,Spots you,Whoa! You're enormous!,startled
+MR2_11,Kithkin Male Rogue 2,Spots you,"Halt! Hand over your, um, everything!",trying to sound tough
+MR2_12,Kithkin Male Rogue 2,Spots you,Shadow strikes! That's me! I'm Shadow!,shouting
+MR2_13,Kithkin Male Rogue 2,Loses you,Right there! It was right there! I only blinked!,confused
+MR2_14,Kithkin Male Rogue 2,Loses you,Lads? I don't like it when they vanish.,nervous
+MR2_15,Kithkin Male Rogue 2,Loses you,"Oh good, all gone. I mean, oh no, all gone.",relieved
+MR2_16,Kithkin Male Rogue 2,Fighting,I'm doing it! I'm fighting!,shouting
+MR2_17,Kithkin Male Rogue 2,Fighting,Have some of this! And this! And that one too!,shouting
+MR2_18,Kithkin Male Rogue 2,Fighting,Can't catch me! Can't catch me!,laughing
+MR2_19,Kithkin Male Rogue 2,Fighting,I've been practising!,shouting
+MR2_20,Kithkin Male Rogue 2,Fighting,Is anybody watching? I got one in!,breathless
+MR2_21,Kithkin Male Rogue 2,Fighting,Give up! Please give up!,shouting
+MR2_22,Kithkin Male Rogue 2,Fighting,You fight like you've got porridge in your boots!,mocking
+MR2_23,Kithkin Male Rogue 2,Fighting,"Charge! Wait, why's nobody else charging?",shouting
+MR2_24,Kithkin Male Rogue 2,Gets hit,"Ow! Ow, ow, ow!",yelps
+MR2_25,Kithkin Male Rogue 2,Gets hit,You actually hit me!,shocked
+MR2_26,Kithkin Male Rogue 2,Gets hit,I bit my tongue!,pained
+MR2_27,Kithkin Male Rogue 2,Gets hit,That really hurt!,whimpering
+MR2_28,Kithkin Male Rogue 2,Runs away,Run away! Run away!,screaming
+MR2_29,Kithkin Male Rogue 2,Runs away,I don't want to be Shadow any more!,panicked
+MR2_30,Kithkin Male Rogue 2,Runs away,I'm just here for the food!,panicked
+MR2_31,Kithkin Male Rogue 2,Friend dies,"Get up! Come on, get up!",horrified
+MR2_32,Kithkin Male Rogue 2,Friend dies,We were going to learn to whittle!,voice breaking
+MR2_33,Kithkin Male Rogue 2,Friend dies,I'll get you! I'll really get you!,furious
+MR2_34,Kithkin Male Rogue 2,Dies,But I had... a pie on.,weakly
+MR2_35,Kithkin Male Rogue 2,Dies,Oh. That's... a lot of blood.,surprised
+MR2_36,Kithkin Male Rogue 2,Dies,Tell them... I was brave.,fading
+MR2_37,Kithkin Male Rogue 2,Wins,I won? I won!,amazed
+MR2_38,Kithkin Male Rogue 2,Wins,Did you see that? Tell me you saw that!,breathless
+MR2_39,Kithkin Male Rogue 2,Wins,Dibs on the sandwiches!,excited
+MH1_01,Kithkin Male Hunter,Greets you,Easy now. You walk like a mammoth in clogs.,quietly
+MH1_02,Kithkin Male Hunter,Greets you,"Morning. Keep downwind, if you'd be so kind.",calm
+MH1_03,Kithkin Male Hunter,Greets you,"Good woods, these. Treat them kindly.",friendly
+MH1_04,Kithkin Male Hunter,Greets you,You're too big to stew and too loud to track with. Off you go.,wry
+MH1_05,Kithkin Male Hunter,Greets you,"Seen any deer? No, I don't suppose you would.",low
+MH1_06,Kithkin Male Hunter,Greets you,"There's room at the fire, if you've brought your own bowl.",warm
+MH1_07,Kithkin Male Hunter,Idle,Hush now. You'll scare off supper.,whispering
+MH1_08,Kithkin Male Hunter,Idle,Two rabbits and an onion. That's a good day.,softly
+MH1_09,Kithkin Male Hunter,Idle,"Hoof prints. Fresh ones, too.",murmuring
+MH1_10,Kithkin Male Hunter,Idle,"No taxes in the woods. No in-laws, either.",content
+MH1_11,Kithkin Male Hunter,Idle,A patient man eats well.,thoughtful
+MH1_12,Kithkin Male Hunter,Idle,Wind's turning. They'll smell us by dusk.,quietly
+MH1_13,Kithkin Male Hunter,Idle,Wolves don't bother me. Not enough meat on me.,wry
+MH1_14,Kithkin Male Hunter,Idle,"Hmm. Thyme. Growing wild, too.",low hum
+MH1_15,Kithkin Male Hunter,Spots a threat,Hold still. Something's coming.,tense
+MH1_16,Kithkin Male Hunter,Spots a threat,"Go home, friend. I won't miss.",low
+MH1_17,Kithkin Male Hunter,Spots a threat,I see you there. Hands where I can see them.,calm
+MH1_18,Kithkin Male Hunter,Loses you,Gone to ground. Clever.,whispering
+MH1_19,Kithkin Male Hunter,Loses you,I can wait. I'm good at waiting.,quietly
+MH1_20,Kithkin Male Hunter,Loses you,Not worth the arrow.,sighs
+MH1_21,Kithkin Male Hunter,Fighting,I warned you fair.,firm
+MH1_22,Kithkin Male Hunter,Fighting,Deer give me more trouble.,calm
+MH1_23,Kithkin Male Hunter,Fighting,"Back! Back, I said!",shouting
+MH1_24,Kithkin Male Hunter,Fighting,You're just a bigger rabbit.,cold
+MH1_25,Kithkin Male Hunter,Fighting,Breathe out. Let go.,steady
+MH1_26,Kithkin Male Hunter,Fighting,Out of my woods!,shouting
+MH1_27,Kithkin Male Hunter,Gets hit,Hngh! That's a deep one.,grunts
+MH1_28,Kithkin Male Hunter,Gets hit,Careless of me.,pained
+MH1_29,Kithkin Male Hunter,Gets hit,I've had worse off a boar.,through gritted teeth
+MH1_30,Kithkin Male Hunter,Runs away,Into the trees! Quick!,urgent
+MH1_31,Kithkin Male Hunter,Runs away,A smart hunter knows when he's the rabbit.,breathless
+MH1_32,Kithkin Male Hunter,Runs away,"Not today, friend. Not today.",strained
+MH1_33,Kithkin Male Hunter,Friend dies,Rest easy. I'll see to this one.,quietly
+MH1_34,Kithkin Male Hunter,Friend dies,That was my own kin!,angry
+MH1_35,Kithkin Male Hunter,Dies,Good woods... to lie down in.,softly
+MH1_36,Kithkin Male Hunter,Dies,Leave the snares... for my boy.,fading
+MH1_37,Kithkin Male Hunter,Dies,Quiet... at last.,dying breath
+MH1_38,Kithkin Male Hunter,Wins,There. All quiet again.,calm
+MH1_39,Kithkin Male Hunter,Wins,"No good for the pot, that one.",tired
+VG1_01,Kithkin Village Guard,Greets you,Halt! State your business. And your height.,pompous
+VG1_02,Kithkin Village Guard,Greets you,"No swords, no spells and no picking the apples.",stern
+VG1_03,Kithkin Village Guard,Greets you,Welcome to the village. Mind your head. On everything.,warm
+VG1_04,Kithkin Village Guard,Greets you,"Twenty years on watch, and not one stolen pie.",proud
+VG1_05,Kithkin Village Guard,Greets you,"You're not here about the goose, are you?",suspicious
+VG1_06,Kithkin Village Guard,Greets you,Wipe your boots. That's the law here. I wrote it.,official
+VG1_07,Kithkin Village Guard,Idle,Gate's shut. Chickens in. Hat straight. Good.,muttering
+VG1_08,Kithkin Village Guard,Idle,They wanted a tall man for this job. They got the right man.,proud
+VG1_09,Kithkin Village Guard,Idle,"All's well. Very well. Boring, in fact.",yawning
+VG1_10,Kithkin Village Guard,Idle,Somebody's been at the honey again.,grumbling
+VG1_11,Kithkin Village Guard,Idle,I'm not hiding from my wife. I'm patrolling.,dignified
+VG1_12,Kithkin Village Guard,Idle,Bread's out. My watch ends right about now.,sniffing
+VG1_13,Kithkin Village Guard,Idle,We had a dragon over once. I wrote it a stern letter.,thoughtful
+VG1_14,Kithkin Village Guard,Idle,"One lap of the village, then a pie. Two laps, two pies.",brisk
+VG1_15,Kithkin Village Guard,Spots a threat,Ring the bell! Ring the bell!,shouting
+VG1_16,Kithkin Village Guard,Spots a threat,Not one more step! Not one!,stern
+VG1_17,Kithkin Village Guard,Spots a threat,To arms! And somebody fetch my helmet!,shouting
+VG1_18,Kithkin Village Guard,Loses you,"I know every bush in this village, you know.",suspicious
+VG1_19,Kithkin Village Guard,Loses you,I'll be making a note of this.,official
+VG1_20,Kithkin Village Guard,Loses you,"Seen that one off. Good. That's that, then.",relieved
+VG1_21,Kithkin Village Guard,Fighting,"Fight one of us, you fight the whole village!",shouting
+VG1_22,Kithkin Village Guard,Fighting,"In the name of the mayor, fall over!",shouting
+VG1_23,Kithkin Village Guard,Fighting,You've trampled the cabbages!,outraged
+VG1_24,Kithkin Village Guard,Fighting,Hold the gate! Hold it!,shouting
+VG1_25,Kithkin Village Guard,Fighting,"I am the law, and the law is at knee height!",booming
+VG1_26,Kithkin Village Guard,Fighting,Not on my watch!,shouting
+VG1_27,Kithkin Village Guard,Gets hit,You struck an officer!,outraged
+VG1_28,Kithkin Village Guard,Gets hit,Oof! That's a fine! That's a big fine!,grunts
+VG1_29,Kithkin Village Guard,Gets hit,My helmet!,pained
+VG1_30,Kithkin Village Guard,Runs away,I'm fetching reinforcements! That's all!,panicked
+VG1_31,Kithkin Village Guard,Runs away,A tactical walk! A quick one!,breathless
+VG1_32,Kithkin Village Guard,Runs away,Everybody indoors! Me first!,shouting
+VG1_33,Kithkin Village Guard,Friend dies,We lived two doors apart.,grieving
+VG1_34,Kithkin Village Guard,Friend dies,There'll be no mercy now! None!,furious
+VG1_35,Kithkin Village Guard,Dies,Somebody... shut the gate.,weakly
+VG1_36,Kithkin Village Guard,Dies,Twenty years... and not one pie.,fading
+VG1_37,Kithkin Village Guard,Dies,My watch... is done.,dying breath
+VG1_38,Kithkin Village Guard,Wins,Order is restored.,panting
+VG1_39,Kithkin Village Guard,Wins,Let that be a lesson. I'll write it down later.,proud
+FH1_01,Kithkin Female Hunter,Greets you,Careful. I nearly shot you for the feathers.,teasing
+FH1_02,Kithkin Female Hunter,Greets you,"You lost, or just decorative?",dry
+FH1_03,Kithkin Female Hunter,Greets you,Want a rabbit? Ten gold. Want it cooked? Twenty.,confident
+FH1_04,Kithkin Female Hunter,Greets you,You're standing on my snare. Give it a moment.,amused
+FH1_05,Kithkin Female Hunter,Greets you,These aren't the Jarl's deer. He never signed them.,cool
+FH1_06,Kithkin Female Hunter,Greets you,"Sit down, if you like. Not there. That's my lunch.",warm
+FH1_07,Kithkin Female Hunter,Idle,"Come on, my lovely. One step closer.",quietly
+FH1_08,Kithkin Female Hunter,Idle,"Through the eye, at eighty paces. Didn't spoil the fur.",smug
+FH1_09,Kithkin Female Hunter,Idle,Nothing. They know my tune by now.,whistles softly
+FH1_10,Kithkin Female Hunter,Idle,Men say they like a girl who can cook. Then I bring the axe.,dry
+FH1_11,Kithkin Female Hunter,Idle,Never trust a quiet forest. Or a quiet baby.,thoughtful
+FH1_12,Kithkin Female Hunter,Idle,Bow's waxed. Knife's sharp. Belly's empty. Let's go.,content
+FH1_13,Kithkin Female Hunter,Idle,"Fox. Two of them. Sharing, by the look of it.",murmuring
+FH1_14,Kithkin Female Hunter,Idle,My brother hunts mushrooms. Says they put up a fight.,amused
+FH1_15,Kithkin Female Hunter,Spots a threat,"That's far enough, gorgeous.",cool
+FH1_16,Kithkin Female Hunter,Spots a threat,"I've one arrow with your name on. I can't spell, so any will do.",low
+FH1_17,Kithkin Female Hunter,Spots a threat,Eyes up. We're not alone.,alert
+FH1_18,Kithkin Female Hunter,Loses you,Hiding? At your size?,teasing
+FH1_19,Kithkin Female Hunter,Loses you,I can hear you breathing.,whispering
+FH1_20,Kithkin Female Hunter,Loses you,Suit yourself. I've dinner to catch.,bored
+FH1_21,Kithkin Female Hunter,Fighting,I never miss twice!,confident
+FH1_22,Kithkin Female Hunter,Fighting,"You're as big as a barn, and I hit barns!",mocking
+FH1_23,Kithkin Female Hunter,Fighting,"Dance for me, big feet!",shouting
+FH1_24,Kithkin Female Hunter,Fighting,Wrong tree! Wrong girl!,laughing
+FH1_25,Kithkin Female Hunter,Fighting,That one was a warning. This one's not.,cold
+FH1_26,Kithkin Female Hunter,Fighting,Stay down and I'll leave you your ears!,shouting
+FH1_27,Kithkin Female Hunter,Gets hit,"Oh, clever you.",hisses in pain
+FH1_28,Kithkin Female Hunter,Gets hit,That was a lucky one!,pained
+FH1_29,Kithkin Female Hunter,Gets hit,You've spoiled my good jacket!,growling
+FH1_30,Kithkin Female Hunter,Runs away,Bad odds! I don't take bad odds!,breathless
+FH1_31,Kithkin Female Hunter,Runs away,"Another day, big feet!",shouting
+FH1_32,Kithkin Female Hunter,Runs away,"The forest's on my side, you know!",strained
+FH1_33,Kithkin Female Hunter,Friend dies,"Get up. Get up, you daft thing.",shaken
+FH1_34,Kithkin Female Hunter,Friend dies,Now I'm not hunting for the pot.,cold fury
+FH1_35,Kithkin Female Hunter,Dies,Good... shot.,"wry, weak"
+FH1_36,Kithkin Female Hunter,Dies,Tell my brother... he can have the bow.,fading
+FH1_37,Kithkin Female Hunter,Dies,Should've... aimed lower.,dying breath
+FH1_38,Kithkin Female Hunter,Wins,And that's why you look down.,smug
+FH1_39,Kithkin Female Hunter,Wins,One arrow back. Two to dig out. Lovely.,calm
+VW1_01,Kithkin Village Woman,Greets you,"Mind yourself, tall one. That beam's bitten better than you.",warm
+VW1_02,Kithkin Village Woman,Greets you,"Look at you, all bones! Sit down and eat something!",scolding
+VW1_03,Kithkin Village Woman,Greets you,Boots off! I've only just swept!,fussing
+VW1_04,Kithkin Village Woman,Greets you,Fresh loaves! Still warm! Hands off till you've paid!,cheerful
+VW1_05,Kithkin Village Woman,Greets you,Out in this cold with no scarf? Whatever next?,motherly
+VW1_06,Kithkin Village Woman,Greets you,"Now, I'm not one to talk. But sit down, this'll take a while.",gossiping
+VW1_07,Kithkin Village Woman,Idle,"Flour, butter, honey. Who's had my honey?",muttering
+VW1_08,Kithkin Village Woman,Idle,"Eleven grandchildren, and not one can knead.",sighs
+VW1_09,Kithkin Village Woman,Idle,Mm-hmm. Needs more butter. Everything needs more butter.,humming
+VW1_10,Kithkin Village Woman,Idle,"Those chickens won't feed themselves, you know!",bossy
+VW1_11,Kithkin Village Woman,Idle,My husband was no taller than a milk churn. Lovely dancer.,fond
+VW1_12,Kithkin Village Woman,Idle,"Tut, tut. Call that a clean step?",tutting
+VW1_13,Kithkin Village Woman,Idle,"They walk from Morthal for my seed cake, they do.",proud
+VW1_14,Kithkin Village Woman,Idle,"Ooh, my poor feet. Up before the birds, I was.",tired
+VW1_15,Kithkin Village Woman,Spots a threat,You put that sword away this minute!,sharp
+VW1_16,Kithkin Village Woman,Spots a threat,"Children, indoors! Now!",shouting
+VW1_17,Kithkin Village Woman,Spots a threat,I raised six boys. You don't frighten me.,stern
+VW1_18,Kithkin Village Woman,Loses you,And don't you come back!,calling out
+VW1_19,Kithkin Village Woman,Loses you,No manners. No manners at all.,huffing
+VW1_20,Kithkin Village Woman,Loses you,Gone. Right. Who wants cake?,relieved
+VW1_21,Kithkin Village Woman,Fighting,Get out of my village!,shouting
+VW1_22,Kithkin Village Woman,Fighting,"I've got a rolling pin, and I know how to use it!",furious
+VW1_23,Kithkin Village Woman,Fighting,Shame on you! Shame on your mother!,shouting
+VW1_24,Kithkin Village Woman,Fighting,Not near the ovens!,outraged
+VW1_25,Kithkin Village Woman,Fighting,I'll box your ears! Bend down!,shouting
+VW1_26,Kithkin Village Woman,Fighting,Somebody hold that one still for me!,shouting
+VW1_27,Kithkin Village Woman,Gets hit,How dare you!,shocked
+VW1_28,Kithkin Village Woman,Gets hit,Oh! My poor hip!,pained
+VW1_29,Kithkin Village Woman,Gets hit,At my age!,gasps
+VW1_30,Kithkin Village Woman,Runs away,"Help! Somebody, help!",frightened
+VW1_31,Kithkin Village Woman,Runs away,"Oh, my heart! Oh, my legs!",breathless
+VW1_32,Kithkin Village Woman,Runs away,To the cellar! Quickly!,panicked
+VW1_33,Kithkin Village Woman,Friend dies,I baked for that poor soul!,sobbing
+VW1_34,Kithkin Village Woman,Friend dies,"You wicked, wicked creature!",furious
+VW1_35,Kithkin Village Woman,Dies,The bread... mind the bread.,weakly
+VW1_36,Kithkin Village Woman,Dies,"There you are, my love... still dancing.",softly
+VW1_37,Kithkin Village Woman,Dies,Somebody... feed the chickens.,dying breath
+VW1_38,Kithkin Village Woman,Wins,And stay out!,panting
+VW1_39,Kithkin Village Woman,Wins,"There. Now, where was I? Butter.",satisfied
