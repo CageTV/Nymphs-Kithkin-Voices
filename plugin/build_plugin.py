@@ -1,10 +1,12 @@
 """Builds NymphsKithkinVoices.esp (light plugin), its SEQ file, the SkyPatcher voice assignments and
 script/voice_files.csv (which recorded line goes to which in-game voice file).
-Run from anywhere: python3 plugin/build_plugin.py"""
-import csv,os,struct,collections
+Run from anywhere: python3 plugin/build_plugin.py
+Add --kithkin-only for the edition that needs only Kithkins.esp: same voices and form IDs, no spawn lists, no Dawi master."""
+import csv,os,struct,collections,sys
+ONLY='--kithkin-only' in sys.argv
 R=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ESP='NymphsKithkinVoices.esp';QEDID='KithkinVoices'
-MASTERS=['Skyrim.esm','Dawi_NPC_Encounters.esp','Kithkins.esp'];ME=len(MASTERS)
+MASTERS=['Skyrim.esm','Kithkins.esp'] if ONLY else ['Skyrim.esm','Dawi_NPC_Encounters.esp','Kithkins.esp'];ME=len(MASTERS)
 SK,DW,KI=0,1<<24,2<<24
 VOICES=collections.OrderedDict([('MR1',('KithkinMaleRogue',0)),('MR2',('KithkinMaleRogueYoung',0)),('OB1',('KithkinMaleOld',0)),
  ('MH1',('KithkinMaleHunter',0)),('VG1',('KithkinMaleGuard',0)),('FR1',('KithkinFemaleRogue',1)),('FH1',('KithkinFemaleHunter',1)),('VW1',('KithkinFemaleVillager',1))])
@@ -65,11 +67,11 @@ for sig,(cat,num,reset,secs) in T.items():
     dial+=rec('DIAL',tid,[('PNAM',struct.pack('<f',50.0)),('QNAM',struct.pack('<I',quest)),('DATA',struct.pack('<BBH',0,cat,num)),('SNAM',sig.encode()),('TIFC',struct.pack('<I',n))])+grp(struct.pack('<I',tid),7,body)
     ntop+=1;ninf+=n
 qust=rec('QUST',quest,[('EDID',zs(QEDID)),('DNAM',bytes.fromhex('110046ff0000000000000000')),('NEXT',b''),('ANAM',struct.pack('<I',0))])
-nrec=8+3+5+ntop+ninf+1+4+ntop
-hdr=rec('TES4',0,[('HEDR',struct.pack('<fII',1.7,nrec,nid)),('CNAM',zs('Nymph Nerds')),('SNAM',zs("New voices and lines for the Kithkin of 'Kithkins (Halfling-Hobbit) creature mod' (Nexus 140009). Load after Kithkins, Dawi NPC Encounters and Sons of Skyrim."))]
+nrec=8+ntop+ninf+1+3+ntop if ONLY else 8+3+5+ntop+ninf+1+4+ntop
+hdr=rec('TES4',0,[('HEDR',struct.pack('<fII',1.7,nrec,nid)),('CNAM',zs('Nymph Nerds')),('SNAM',zs("New voices and lines for the Kithkin of 'Kithkins (Halfling-Hobbit) creature mod' (Nexus 140009). "+("Load after Kithkins." if ONLY else "Load after Kithkins, Dawi NPC Encounters and Sons of Skyrim.")))]
   +[x for m in MASTERS for x in(('MAST',zs(m)),('DATA',bytes(8)))],0x200)
-out=os.path.join(R,'release','Nymphs - Kithkin Voices');os.makedirs(out+'/Seq',exist_ok=True)
-open(os.path.join(out,ESP),'wb').write(hdr+grp(b'VTYP',0,vtyp)+grp(b'LVLN',0,lvln)+grp(b'DIAL',0,dial)+grp(b'QUST',0,qust))
+out=os.path.join(R,'release','Nymphs - Kithkin Voices'+(' (Kithkin only)' if ONLY else ''));os.makedirs(out+'/Seq',exist_ok=True)
+open(os.path.join(out,ESP),'wb').write(hdr+grp(b'VTYP',0,vtyp)+(b'' if ONLY else grp(b'LVLN',0,lvln))+grp(b'DIAL',0,dial)+grp(b'QUST',0,qust))
 open(out+'/Seq/'+ESP[:-4]+'.seq','wb').write(struct.pack('<I',quest))
 sp=out+'/SKSE/Plugins/SkyPatcher/npc';os.makedirs(sp,exist_ok=True)
 with open(sp+'/'+ESP[:-4]+'.ini','w',newline='\r\n') as f:
